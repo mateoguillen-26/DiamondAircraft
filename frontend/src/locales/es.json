@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "inventory": "Inventario",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "requestQuote": "Solicitar Cotización"
+  },
+  "hero": {
+    "tagline": "ESPECIALISTAS EN PIEZAS AERONÁUTICAS",
+    "title": "Piezas de Precisión.",
+    "titleHighlight": "Rendimiento Comprobado.",
+    "subtitle": "Desde 2013, Diamond Aircraft Parts es la fuente confiable de componentes aeronáuticos aprobados por la FAA/EASA — entregando confiabilidad cuando más importa.",
+    "cta": "Ver Inventario",
+    "ctaSecondary": "Solicitar Cotización",
+    "stat1": "Años de Experiencia",
+    "stat2": "Piezas Gestionadas",
+    "stat3": "Países Atendidos",
+    "stat4": "Disponibilidad de Clientes"
+  },
+  "services": {
+    "badge": "NUESTRAS CAPACIDADES",
+    "title": "Soporte Aeronáutico Integral",
+    "subtitle": "Desde emergencias AOG hasta planificación estratégica de inventario, entregamos las piezas y la experiencia que su operación exige.",
+    "aog": {
+      "title": "Soporte AOG",
+      "desc": "Las situaciones de aeronave en tierra (AOG) requieren acción inmediata. Nuestro equipo AOG 24/7 asegura que las piezas críticas sean localizadas y enviadas para minimizar el tiempo en tierra."
+    },
+    "engines": {
+      "title": "Desmontaje de Motores",
+      "desc": "Nos especializamos en la adquisición y desmontaje de motores CFM56-3, CFM56-5B y CFM56-7B, suministrando kits QEC, módulos y componentes utilizables."
+    },
+    "inventory": {
+      "title": "Comercio de Piezas",
+      "desc": "Amplia red para la compra y venta de piezas aeronáuticas certificadas por FAA/EASA para la familia A320neo, B737 y los programas de motores V2500/CFM56."
+    },
+    "quality": {
+      "title": "Control de Calidad",
+      "desc": "Cada pieza que manejamos cumple con los estándares ASA-100 y la Circular Advisory FAA 00-56, garantizando trazabilidad y documentación completas."
+    },
+    "logistics": {
+      "title": "Logística Global",
+      "desc": "Posicionados estratégicamente para servir a aerolíneas, MROs y talleres de motores en todo el mundo con entrega rápida y confiable."
+    },
+    "consulting": {
+      "title": "Consultoría Técnica",
+      "desc": "Nuestro equipo de profesionales aeronáuticos brinda orientación experta en abastecimiento de piezas, gestión de flotas y estrategias de optimización de costos."
+    }
+  },
+  "certifications": {
+    "badge": "CUMPLIMIENTO Y CALIDAD",
+    "title": "Certificado. Conforme. Confiable.",
+    "subtitle": "Nuestro sistema de gestión de calidad es la base de cada transacción que completamos.",
+    "asa": {
+      "title": "Certificado ASA-100",
+      "desc": "Miembro de la Aviation Suppliers Association, adhiriéndonos a los más altos estándares de calidad de la industria."
+    },
+    "faa": {
+      "title": "FAA AC 00-56",
+      "desc": "Pleno cumplimiento con la Circular Advisory FAA 00-56 — garantizando trazabilidad, documentación y confiabilidad."
+    },
+    "easa": {
+      "title": "EASA Form 1",
+      "desc": "Documentación de liberación autorizada por la Agencia Europea de Seguridad Aérea para todos los componentes aplicables."
+    },
+    "8130": {
+      "title": "FAA 8130-3",
+      "desc": "Etiquetas de Aprobación de Aeronavegabilidad emitidas para todas las piezas certificadas, garantizando conformidad regulatoria mundial."
+    }
+  },
+  "platforms": {
+    "badge": "EXPERIENCIA EN FLOTAS",
+    "title": "Especialización por Plataforma",
+    "subtitle": "Amplia experiencia en las flotas narrowbody más operadas del mundo.",
+    "b737": "Boeing 737 Classic y NG",
+    "a320": "Familia Airbus A320",
+    "cfm56": "Programa de Motores CFM56",
+    "v2500": "Programa de Motores V2500"
+  },
+  "about": {
+    "badge": "NOSOTROS",
+    "title": "Una Década de Excelencia Aeronáutica",
+    "body1": "Fundada en 2013, Diamond Aircraft Parts ha crecido de un comerciante especializado en componentes de motores a un proveedor integral de piezas aeronáuticas de posventa, confiado por aerolíneas, MROs y talleres de motores en todo el mundo.",
+    "body2": "Nuestro equipo combina décadas de experiencia en la industria aeronáutica con un compromiso inquebrantable con la calidad, el cumplimiento y el servicio al cliente. Entendemos que en aviación, la precisión no es opcional — es el único estándar.",
+    "mission": "Misión",
+    "missionText": "Proveer a la industria aeronáutica con piezas confiables, certificadas y completamente trazables — entregadas con la urgencia y el profesionalismo que las operaciones de nuestros clientes exigen.",
+    "vision": "Visión",
+    "visionText": "Ser el nombre más confiable en piezas aeronáuticas de posventa, reconocido globalmente por calidad, integridad e innovación.",
+    "experience": "Años en el Negocio",
+    "partsTraded": "Transacciones de Piezas",
+    "countries": "Mercados Globales"
+  },
+  "contact": {
+    "badge": "CONTÁCTENOS",
+    "title": "Hablemos de Aviación",
+    "subtitle": "Ya sea una situación AOG o una consulta de abastecimiento estratégico, nuestro equipo está listo para responder.",
+    "form": {
+      "name": "Nombre Completo",
+      "email": "Correo Empresarial",
+      "company": "Empresa / Organización",
+      "subject": "Asunto",
+      "message": "Su Mensaje",
+      "submit": "Enviar Mensaje",
+      "sending": "Enviando...",
+      "successTitle": "¡Mensaje Enviado!",
+      "successBody": "Hemos recibido su consulta. Espere una respuesta en 24–48 horas hábiles.",
+      "errorBody": "Algo salió mal. Inténtelo de nuevo o contáctenos directamente.",
+      "subjects": {
+        "aog": "Solicitud de Piezas AOG",
+        "quote": "Solicitar Cotización",
+        "buying": "Vender Piezas",
+        "selling": "Comprar Piezas",
+        "consulting": "Consultoría Técnica",
+        "general": "Consulta General"
+      }
+    },
+    "info": {
+      "title": "Información de Contacto",
+      "email": "info@diamondaircraft.us",
+      "phone": "+1 (800) 000-0000",
+      "hours": "Lun–Vie: 8am – 6pm EST",
+      "aog": "Soporte AOG 24/7 Disponible"
+    }
+  },
+  "footer": {
+    "tagline": "Piezas aeronáuticas de posventa confiables desde 2013.",
+    "quickLinks": "Accesos Rápidos",
+    "services": "Servicios",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "rights": "Todos los derechos reservados.",
+    "asa": "Miembro Certificado ASA-100"
+  },
+  "common": {
+    "learnMore": "Saber Más",
+    "viewAll": "Ver Todo",
+    "requestQuote": "Solicitar Cotización",
+    "available": "En Stock",
+    "limited": "Limitado",
+    "serviceable": "Utilizable",
+    "asRemoved": "Como Removido",
+    "loading": "Cargando...",
+    "error": "Algo salió mal.",
+    "backToTop": "Volver Arriba"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "inventory": "Inventory",
+    "about": "About Us",
+    "contact": "Contact",
+    "requestQuote": "Request a Quote"
+  },
+  "hero": {
+    "tagline": "AVIATION AFTERMARKET SPECIALISTS",
+    "title": "Precision Parts.",
+    "titleHighlight": "Proven Performance.",
+    "subtitle": "Since 2013, Diamond Aircraft Parts has been the trusted source for FAA/EASA-approved aircraft components — delivering reliability when it matters most.",
+    "cta": "Explore Inventory",
+    "ctaSecondary": "Get a Quote",
+    "stat1": "Years of Experience",
+    "stat2": "Parts Sourced",
+    "stat3": "Countries Served",
+    "stat4": "Customer Uptime"
+  },
+  "services": {
+    "badge": "OUR CAPABILITIES",
+    "title": "Full-Spectrum Aviation Support",
+    "subtitle": "From AOG emergencies to strategic inventory planning, we deliver the parts and expertise your operation demands.",
+    "aog": {
+      "title": "AOG Support",
+      "desc": "Aircraft on Ground situations require immediate action. Our 24/7 AOG desk ensures critical parts are sourced and shipped to minimize your ground time."
+    },
+    "engines": {
+      "title": "Engine Teardowns",
+      "desc": "We specialize in the acquisition and teardown of CFM56-3, CFM56-5B, and CFM56-7B engines, supplying QEC kits, modules, and serviceable components."
+    },
+    "inventory": {
+      "title": "Parts Trading",
+      "desc": "Extensive network for buying and selling FAA/EASA-certified aircraft parts for A320neo, B737 family, and V2500/CFM56 engine programs."
+    },
+    "quality": {
+      "title": "Quality Assurance",
+      "desc": "Every part we handle meets ASA-100 standards and complies with FAA Advisory Circular 00-56, ensuring full traceability and documentation."
+    },
+    "logistics": {
+      "title": "Global Logistics",
+      "desc": "Strategically positioned to serve airlines, MROs, and engine shops worldwide with fast, reliable delivery and customs expertise."
+    },
+    "consulting": {
+      "title": "Technical Consulting",
+      "desc": "Our team of aviation professionals provides expert guidance on parts sourcing, fleet management, and cost optimization strategies."
+    }
+  },
+  "certifications": {
+    "badge": "COMPLIANCE & QUALITY",
+    "title": "Certified. Compliant. Trusted.",
+    "subtitle": "Our quality management system is the backbone of every transaction we complete.",
+    "asa": {
+      "title": "ASA-100 Certified",
+      "desc": "Member of the Aviation Suppliers Association, adhering to the highest industry quality standards."
+    },
+    "faa": {
+      "title": "FAA AC 00-56",
+      "desc": "Full compliance with FAA Advisory Circular 00-56 — guaranteeing traceability, documentation, and reliability."
+    },
+    "easa": {
+      "title": "EASA Form 1",
+      "desc": "European Aviation Safety Agency-authorized release documentation for all applicable components."
+    },
+    "8130": {
+      "title": "FAA 8130-3",
+      "desc": "Airworthiness Approval Tags issued for all certified parts, ensuring regulatory compliance worldwide."
+    }
+  },
+  "platforms": {
+    "badge": "FLEET EXPERTISE",
+    "title": "Platform Specialization",
+    "subtitle": "Deep expertise across the world's most widely operated narrowbody fleets.",
+    "b737": "Boeing 737 Classic & NG",
+    "a320": "Airbus A320 Family",
+    "cfm56": "CFM56 Engine Program",
+    "v2500": "V2500 Engine Program"
+  },
+  "about": {
+    "badge": "ABOUT US",
+    "title": "A Decade of Aviation Excellence",
+    "body1": "Founded in 2013, Diamond Aircraft Parts has grown from a specialized engine component trader into a full-service aviation aftermarket provider trusted by airlines, MROs, and engine shops across the globe.",
+    "body2": "Our team combines decades of aviation industry experience with a relentless commitment to quality, compliance, and customer service. We understand that in aviation, precision isn't optional — it's the only standard.",
+    "mission": "Mission",
+    "missionText": "To provide the aviation industry with reliable, certified, and fully traceable parts — delivered with the urgency and professionalism that our customers' operations demand.",
+    "vision": "Vision",
+    "visionText": "To be the most trusted name in aviation aftermarket parts, recognized globally for quality, integrity, and innovation.",
+    "experience": "Years in Business",
+    "partsTraded": "Parts Transactions",
+    "countries": "Global Markets"
+  },
+  "contact": {
+    "badge": "GET IN TOUCH",
+    "title": "Let's Talk Aviation",
+    "subtitle": "Whether it's an AOG situation or a strategic sourcing inquiry, our team is ready to respond.",
+    "form": {
+      "name": "Full Name",
+      "email": "Business Email",
+      "company": "Company / Organization",
+      "subject": "Subject",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "successTitle": "Message Sent!",
+      "successBody": "We've received your inquiry. Expect a response within 24–48 business hours.",
+      "errorBody": "Something went wrong. Please try again or contact us directly.",
+      "subjects": {
+        "aog": "AOG Parts Request",
+        "quote": "Request a Quote",
+        "buying": "Selling Parts",
+        "selling": "Purchasing Parts",
+        "consulting": "Technical Consulting",
+        "general": "General Inquiry"
+      }
+    },
+    "info": {
+      "title": "Contact Information",
+      "email": "info@diamondaircraft.us",
+      "phone": "+1 (800) 000-0000",
+      "hours": "Mon–Fri: 8am – 6pm EST",
+      "aog": "24/7 AOG Support Available"
+    }
+  },
+  "footer": {
+    "tagline": "Trusted aviation aftermarket parts since 2013.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved.",
+    "asa": "ASA-100 Certified Member"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "requestQuote": "Request Quote",
+    "available": "In Stock",
+    "limited": "Limited",
+    "serviceable": "Serviceable",
+    "asRemoved": "As Removed",
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "backToTop": "Back to Top"
+  }
+}
