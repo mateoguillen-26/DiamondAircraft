@@ -129,7 +129,7 @@ export default function Inventory() {
   });
 
   return (
-    <div className="pt-18">
+    <div className="pt-24">
       {/* Hero */}
       <section className="bg-navy-900 py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-hero-pattern opacity-40" />

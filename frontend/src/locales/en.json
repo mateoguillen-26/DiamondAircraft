@@ -117,10 +117,13 @@
     },
     "info": {
       "title": "Contact Information",
-      "email": "info@diamondaircraft.us",
-      "phone": "+1 (800) 000-0000",
+      "email": "Sales@diamondaircraft.us",
+      "emailAog": "Aog@diamondaircraft.us",
+      "phone": "+1 305 456 8400",
+      "phoneAog": "+1.305.204.3409 Ext. 1022",
       "hours": "Mon–Fri: 8am – 6pm EST",
-      "aog": "24/7 AOG Support Available"
+      "aog": "24/7 AOG Support Available",
+      "address": "11003 NW 33rd St., Doral, FL 33172, USA"
     }
   },
   "footer": {
