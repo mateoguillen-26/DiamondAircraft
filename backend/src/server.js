@@ -11,7 +11,7 @@ const partsRoutes = require('./routes/parts');
 const healthRoutes = require('./routes/health');
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 8080;
 
 // ─── Security Middleware ──────────────────────────────────────────────────────
 app.use(helmet());
@@ -93,7 +93,7 @@ app.use((err, req, res, next) => {
 });
 
 // ─── Start Server ─────────────────────────────────────────────────────────────
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`✈  Diamond Aircraft API running on port ${PORT} [${process.env.NODE_ENV || 'development'}]`);
 });
 
