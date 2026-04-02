@@ -1,0 +1,40 @@
+# Node modules
+**/node_modules
+**/.npm
+
+# Build output (se regenera en el build)
+frontend/dist
+frontend/.vite
+
+# Archivos de desarrollo
+**/.env
+**/.env.local
+**/.env.development
+frontend/.env*
+
+# Git
+.git
+.gitignore
+
+# Logs
+**/*.log
+**/logs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+**/*.swp
+
+# Tests
+**/__tests__
+**/*.test.js
+**/*.spec.js
+**/coverage
+
+# Docker
+Dockerfile
+.dockerignore
