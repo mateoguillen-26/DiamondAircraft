@@ -199,8 +199,13 @@ function ServicesPreview() {
   ];
 
   return (
-    <section className="py-24 bg-white">
-      <div className="container-wide">
+    <section className="relative py-24 bg-white overflow-hidden">
+      {/* Avion desde atras — muy transparente como textura de fondo */}
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.26]"
+        style={{ backgroundImage: "url('/images/plane-undercarriage.png')" }}
+      />
+      <div className="container-wide relative z-10">
         <AnimatedSection className="text-center mb-16">
           <span className="section-badge mb-4">{t('services.badge')}</span>
           <h2 className="text-4xl sm:text-5xl font-black text-navy-900 mb-4">{t('services.title')}</h2>
@@ -291,13 +296,8 @@ function PlatformSection() {
   ];
 
   return (
-    <section className="relative py-24 overflow-hidden">
-      {/* Background image with dark overlay */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/images/plane-undercarriage.png')" }}
-      />
-      <div className="absolute inset-0 bg-navy-900/88" />
+    <section className="relative py-24 overflow-hidden bg-navy-900">
+      {/* Sin imagen de fondo — navy sólido para mejor contraste de las tarjetas */}
 
       <div className="container-wide relative z-10">
         <AnimatedSection className="text-center mb-16">
